@@ -38,6 +38,7 @@ log.workspace = true
 
 # Pin utilities
 pin-project-lite = "0.2"
+rustls-pki-types = "1.13.1"
 
 [[example]]
 name = "demo"

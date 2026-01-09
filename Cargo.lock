@@ -2591,6 +2591,7 @@ dependencies = [
  "pin-project-lite",
  "reqwest 0.12.24 (git+https://github.com/Dreaming-Codes/reqwest?branch=custom-hyper-connector)",
  "rustls",
+ "rustls-pki-types",
  "thiserror",
  "tokio",
  "tokio-rustls",
